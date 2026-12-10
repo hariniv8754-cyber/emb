@@ -1,0 +1,7 @@
+Library Rules
+
+The college library is open from 9:00 AM to 5:00 PM.
+Students can borrow up to three books at a time.
+Books must be returned within 14 days.
+Students must maintain silence inside the library.
+Students must show their college identity card when borrowing books.
